@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF8F3;
+  --surface: #FFFFFF;
+  --surface-muted: #F3EFE6;
+  --foreground: #1B2420;
+  --foreground-muted: #5B6761;
+  --border: #E5DEC9;
+
+  --emerald-950: #092C21;
+  --emerald-900: #0F4C3A;
+  --emerald-800: #145C46;
+  --emerald-700: #1D755A;
+  --emerald-600: #268E6E;
+  --emerald-100: #E3F1EC;
+  --emerald-50: #F1F8F5;
+
+  --gold-700: #8A6519;
+  --gold-600: #A97E26;
+  --gold-500: #C89B3C;
+  --gold-400: #D9A94E;
+  --gold-100: #FBF3DF;
+  --gold-50: #FDF9EE;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-border: var(--border);
+
+  --color-emerald-950: var(--emerald-950);
+  --color-emerald-900: var(--emerald-900);
+  --color-emerald-800: var(--emerald-800);
+  --color-emerald-700: var(--emerald-700);
+  --color-emerald-600: var(--emerald-600);
+  --color-emerald-100: var(--emerald-100);
+  --color-emerald-50: var(--emerald-50);
+
+  --color-gold-700: var(--gold-700);
+  --color-gold-600: var(--gold-600);
+  --color-gold-500: var(--gold-500);
+  --color-gold-400: var(--gold-400);
+  --color-gold-100: var(--gold-100);
+  --color-gold-50: var(--gold-50);
+
+  --font-sans: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Islamic-inspired geometric motif for hero & dark emerald panels */
+.pattern-emerald {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(217, 169, 78, 0.14), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(38, 142, 110, 0.25), transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D9A94E' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M28 4L34 22L52 28L34 34L28 52L22 34L4 28L22 22Z'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.pattern-ivory {
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(15, 76, 58, 0.04), transparent 40%),
+    radial-gradient(circle at 90% 90%, rgba(200, 155, 60, 0.06), transparent 40%);
+}
